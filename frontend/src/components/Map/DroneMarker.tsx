@@ -80,10 +80,10 @@ const DroneMarker: React.FC<DroneMarkerProps> = ({ map, drones }) => {
         el.addEventListener("click", () => {
           popup.addTo(map);
         });
-
+ 
         if (!hasCentered.current) {
           map.flyTo({ center: lngLat, zoom: 13.3 });
-          hasCentered.current = true;
+          hasCentered.current = false;
         }
       }
     });
