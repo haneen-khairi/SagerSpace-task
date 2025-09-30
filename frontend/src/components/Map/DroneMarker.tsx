@@ -75,6 +75,7 @@ const DroneMarker: React.FC<DroneMarkerProps> = ({ map, drones }) => {
           .addTo(map);
 
         markersRef.current[registration] = marker;
+        
 
         el.addEventListener("click", () => {
           popup.addTo(map);
